@@ -276,7 +276,7 @@ const UI = (() => {
     root.id = 'cp-root';
     /* Panel starts hidden — no cp-minimized class needed */
     root.setAttribute('role', 'region');
-    root.setAttribute('aria-label', 'Music Player');
+    root.setAttribute('aria-label', 'Pemutar Musik');
 
     root.innerHTML = `
       <!-- Ambient blurred bg from cover -->
@@ -309,8 +309,7 @@ const UI = (() => {
 
           <!-- Track info -->
           <div class="cp-info">
-            <p class="cp-title">♪ Loading…</p>
-            <p class="cp-artist"></p>
+            <p class="cp-title">♪ Memuat…</p>
           </div>
 
           <!-- Progress bar -->
@@ -327,14 +326,14 @@ const UI = (() => {
 
           <!-- Controls -->
           <div class="cp-controls">
-            <button class="cp-btn cp-prev-btn" aria-label="Previous track">
+            <button class="cp-btn cp-prev-btn" aria-label="Lagu sebelumnya">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6V6zm3.5 6 8.5 5V7L9.5 12z"/></svg>
             </button>
-            <button class="cp-btn cp-play-btn" aria-label="Play or pause">
+            <button class="cp-btn cp-play-btn" aria-label="Putar atau jeda">
               <svg class="cp-icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7L8 5z"/></svg>
               <svg class="cp-icon-pause cp-hidden" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
             </button>
-            <button class="cp-btn cp-next-btn" aria-label="Next track">
+            <button class="cp-btn cp-next-btn" aria-label="Lagu berikutnya">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>
             </button>
           </div>
@@ -354,13 +353,13 @@ const UI = (() => {
       </div><!-- /cp-card -->
 
       <!-- Minimise toggle -->
-      <button class="cp-mini-btn" aria-label="Toggle player size">
+      <button class="cp-mini-btn" aria-label="Perkecil/Perbesar pemutar">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 13H5v-2h14v2z"/></svg>
       </button>
 
       <!-- Fallback tap notice -->
       <div class="cp-fallback cp-hidden">
-        <span>♪ Tap to play music</span>
+        <span>♪ Ketuk untuk memutar musik</span>
       </div>
     `;
 
@@ -369,7 +368,7 @@ const UI = (() => {
     /* Build floating toggle button */
     toggleBtn = document.createElement('button');
     toggleBtn.id = 'cp-toggle-btn';
-    toggleBtn.setAttribute('aria-label', 'Toggle music player');
+    toggleBtn.setAttribute('aria-label', 'Tampilkan/ Sembunyikan pemutar musik');
     toggleBtn.setAttribute('aria-expanded', 'false');
     toggleBtn.innerHTML = `
       <!-- Musical note icon -->
